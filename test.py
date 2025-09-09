@@ -1,5 +1,6 @@
 import requests
 
+GITHUB_TOKEN = "token"
 OWNER = "rohanpawar-rebase"
 REPO = "MCP-assignment"
 

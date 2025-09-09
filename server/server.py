@@ -3,6 +3,7 @@ import requests
 import base64
 
 # ---------------- Config ---------------- #
+GITHUB_TOKEN = "token"
 OWNER = "rohanpawar-rebase"
 REPO = "GenAI-bootcamp"
 

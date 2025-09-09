@@ -32,7 +32,7 @@ class MCPClient:
         print("File Content:", file_content, "\n")
 
         print("Testing search_docs...")
-        search_results = self.search_docs("basic-rag")  # Example keyword in docs
+        search_results = self.search_docs("docs")  # Example keyword in docs
         print("Search Results:", search_results, "\n")
 
 if __name__ == "__main__":
